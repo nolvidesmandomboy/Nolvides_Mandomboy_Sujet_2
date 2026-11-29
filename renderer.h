@@ -9,7 +9,15 @@
 #include "shader.h"
 #include "object.h"
 
+#ifdef _MSC_VER
+#define ASSERT(x) if (!(x)) __debugbreak();
+#elif defined(_WIN32)
+#include <cstdlib>
+#define ASSERT(x) if (!(x)) std::abort();
+#else
+#include <csignal>
 #define ASSERT(x) if (!(x)) raise(SIGTRAP);
+#endif
 #define GLCall(x) GLClearError();\
     x;\
     ASSERT(GLLogCall(#x, __FILE__, __LINE__));
