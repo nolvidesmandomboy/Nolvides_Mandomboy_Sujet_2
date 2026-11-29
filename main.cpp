@@ -83,8 +83,8 @@ int main()
     Camera camera(width, height);
 
     // Ajout des contrôles à la caméra
-    camera.position = glm::vec3(0.0f, 10.0f, 30.0f);
-    camera.verticalAngle = -0.2f;
+    camera.position = glm::vec3(0.0f, 4.0f, 12.0f);
+    camera.verticalAngle = -0.32f;
 
 /////////////////////////Instenciation des shaders///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
@@ -111,7 +111,7 @@ int main()
     //o.position.y = 2.0f;
 
     //Réduction de l'avion
-    o.scale = 0.25f;
+    o.scale = 0.10f;
 
     //plan carré pour la terre
     const float tailleTerre = 200.0f;
