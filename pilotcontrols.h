@@ -27,6 +27,10 @@ private:
 
     float m_DistanceCamera;
     float m_HauteurCamera;
+    float m_OrbiteH;
+    float m_OrbiteV;
+    float m_SensibiliteOrbite;
+    glm::vec2 m_DernierCurseur;
 };
 
 

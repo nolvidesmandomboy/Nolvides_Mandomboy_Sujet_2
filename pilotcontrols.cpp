@@ -7,7 +7,9 @@ PilotControls::PilotControls(GLFWwindow* window, Camera *camera, Object *avion):
     m_Vitesse(8.0f), m_Cap(0.0f), m_Tangage(0.0f),
     m_VitesseMin(3.0f), m_VitesseMax(30.0f), m_Acceleration(8.0f),
     m_TangageMax(0.6f), m_VitesseRotation(1.0f), m_AltitudeMin(0.5f),
-    m_DistanceCamera(10.0f), m_HauteurCamera(3.0f)
+    m_DistanceCamera(10.0f), m_HauteurCamera(3.0f),
+    m_OrbiteH(0.0f), m_OrbiteV(0.0f), m_SensibiliteOrbite(0.005f), m_DernierCurseur(-1.0f, -1.0f)
+
 {
 }
 
@@ -59,8 +61,46 @@ void PilotControls::update(float deltaTime, Shader *shader)
     m_Avion->rotationAngles.x = -m_Tangage;    // signe moins : une rotation positive autour de X baisse le nez (qui est en +Z)
     m_Avion->rotationAngles.z = 0.0f;
 
-    // Caméra derrière et au-dessus de l'avion, qui le regarde
+    // Orbite : clic gauche (ou molette) maintenu + déplacement de la souris
+    bool orbite = glfwGetMouseButton(m_Window, GLFW_MOUSE_BUTTON_LEFT) == GLFW_PRESS
+                  || glfwGetMouseButton(m_Window, GLFW_MOUSE_BUTTON_MIDDLE) == GLFW_PRESS;
+    if (orbite)
+    {
+        double xpos, ypos;
+        glfwGetCursorPos(m_Window, &xpos, &ypos);
+        if (m_DernierCurseur.x != -1.0f)
+        {
+            m_OrbiteH -= m_SensibiliteOrbite * float(xpos - m_DernierCurseur.x);
+            m_OrbiteV += m_SensibiliteOrbite * float(ypos - m_DernierCurseur.y);
+        }
+        m_DernierCurseur = glm::vec2(float(xpos), float(ypos));
+    }
+    else
+    {
+        // Bouton relâché : la caméra revient derrière l'avion
+        //m_DernierCurseur = glm::vec2(-1.0f, -1.0f);
+        //m_OrbiteH = 0.0f;
+        //m_OrbiteV = 0.0f;
+    }
+    m_OrbiteV = glm::clamp(m_OrbiteV, -0.7f, 0.7f);
+
+    // Caméra : derrière et au-dessus de l'avion, puis décalée par l'orbite
     glm::vec3 positionCamera = m_Avion->position - direction * m_DistanceCamera + glm::vec3(0.0f, m_HauteurCamera, 0.0f);
+    glm::vec3 decalage = positionCamera - m_Avion->position;     // vecteur de l'avion vers la caméra
+
+    // 1) rotation autour de la verticale (Y) : tourne autour de l'avion
+    glm::mat4 rotationH = glm::rotate(glm::mat4(1.0f), m_OrbiteH, glm::vec3(0.0f, 1.0f, 0.0f));
+    decalage = glm::vec3(rotationH * glm::vec4(decalage, 0.0f));
+
+    // 2) rotation autour de l'axe horizontal perpendiculaire au décalage : monte ou descend la caméra
+    glm::vec3 axe = glm::cross(glm::vec3(0.0f, 1.0f, 0.0f), decalage);
+    if (glm::length(axe) > 0.001f)
+    {
+        glm::mat4 rotationV = glm::rotate(glm::mat4(1.0f), -m_OrbiteV, glm::normalize(axe));
+        decalage = glm::vec3(rotationV * glm::vec4(decalage, 0.0f));
+    }
+
+    positionCamera = m_Avion->position + decalage;
     glm::vec3 versAvion = glm::normalize(m_Avion->position - positionCamera);
 
     m_Camera->position = positionCamera;
