@@ -4,8 +4,8 @@ Ce projet est un simulateur d'avion en 3D réalisé dans le cadre d'un TP. Un av
 
 Le projet est construit à partir du code de base fourni pour le corrigé du TP de Florian Geniet : l'architecture d'origine a été conservée et complétée.
 
-[Vue de pilotage](images/capture_pilotage.png)
-[Vue de profil](images/Capture_Avion.png)
+<img src="images/capture_pilotage.png" alt="Vue de pilotage" width="300">
+<img src="images/Capture_Avion.png" alt="Vue de profil" width="300">
 
 # Commandes
 
