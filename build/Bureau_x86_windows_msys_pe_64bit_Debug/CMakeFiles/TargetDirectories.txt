@@ -1,0 +1,3 @@
+C:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug/CMakeFiles/Simulateur_d_Avion.dir
+C:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug/CMakeFiles/edit_cache.dir
+C:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug/CMakeFiles/rebuild_cache.dir
