@@ -106,6 +106,30 @@ int main()
     //Object o2("/home/FGeniet/ENSG/2022-2023/OpenGL/opengl_api_tsi/obj/dora2.obj","/home/FGeniet/ENSG/2022-2023/OpenGL/opengl_api_tsi/textures/dora2.png");
     //Object o("/home/FGeniet/ENSG/2022-2023/OpenGL/opengl_api_tsi/obj/cube2.obj","/home/FGeniet/ENSG/2022-2023/OpenGL/opengl_api_tsi/textures/marbre.png");
 
+    //Changement de position du singe
+    o.position.y = 2.0f;
+
+    //plan carré pour la terre
+    const float tailleTerre = 200.0f;
+    const float h = tailleTerre / 2.0f;
+
+    // Sommets, UV et normales de la terre
+    std::vector<glm::vec3> terreSommets = {
+        glm::vec3(-h, 0, -h), glm::vec3(-h, 0,  h), glm::vec3( h, 0,  h),
+        glm::vec3(-h, 0, -h), glm::vec3( h, 0,  h), glm::vec3( h, 0, -h)
+    };
+
+
+    std::vector<glm::vec2> terreUVs = {
+        glm::vec2(0, 1), glm::vec2(0, 0), glm::vec2(1, 0),
+        glm::vec2(0, 1), glm::vec2(1, 0), glm::vec2(1, 1)
+    };
+
+
+    std::vector<glm::vec3> terreNormales(6, glm::vec3(0, 1, 0));
+
+    Object terre(terreSommets, terreUVs, terreNormales, path+"/textures/carte_monde.jpg");
+
     glm::mat4 p = camera.getProjectionMatrix();
     glm::mat4 v = camera.getViewMatrix();
     glm::mat4 m = o.getModelMatrix();
@@ -120,7 +144,7 @@ int main()
     shader.setUniformMat4f("MVP",mvp);
     shader.setUniformMat4f("M", m);
 
-    PointLight pl(glm::vec3(0,0,15), glm::vec3(1,1,1), 50);
+    PointLight pl(glm::vec3(0,300,15), glm::vec3(1,1,1), 100000);
     pl.Bind(&shader);
 
 
@@ -169,26 +193,29 @@ int main()
         ////////////////On bouge la camera///////////////
 
         o.rotationAngles.y=currentTime;
-        controls.update(deltaTime, &shader);
         camera.computeMatrices(width, height);
         p = camera.getProjectionMatrix();
         v = camera.getViewMatrix();
+
+
+
+
+
+        ////////////////On dessine///////////////
+
+        glm::mat4 mTerre = terre.getModelMatrix();
+        shader.setUniformMat4f("MVP", p*v*mTerre);
+        shader.setUniformMat4f("M", mTerre);
+        renderer.Draw(va, terre, shader);
+
+
+
         m = o.getModelMatrix();
-
-
-
-
-        shader.setUniformMat4f("MVP",p*v*m);
+        shader.setUniformMat4f("MVP", p*v*m);
         shader.setUniformMat4f("M", m);
-
-        ////////////////On dessine///////////////
-
-
-
-
         renderer.Draw(va, o, shader);
 
-
+        controls.update(deltaTime, &shader);
 
         ////////////////Partie rafraichissement de l'image et des évènements///////////////
 
