@@ -70,7 +70,7 @@ bool Object::loadOBJ(const char *path, std::vector<glm::vec3> &out_vertices, std
                 }
 
                 else if(nb_pts==4){
-                    std::cout<<"carré"<<std::endl;
+                    // std::cout<<"carré"<<std::endl;
 
 
                     vertexIndices.push_back(vertexIndex[0]);
