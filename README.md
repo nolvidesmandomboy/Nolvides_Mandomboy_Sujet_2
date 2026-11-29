@@ -49,7 +49,7 @@ git clone https://github.com/nolvidesmandomboy/Simulateur_d_Avion.git
 Le chemin des ressources (shaders, textures, modèles) est écrit en dur au début de `main.cpp`. Il faut le modifier pour qu'il corresponde à l'emplacement du projet sur la machine utilisée :
 
 ```cpp
-string path = "C:/Users/dell/Simulateur_d_Avion";   // à adapter
+string path = "C:/Users/dell/Simulateur_d_Avion";   // chemin à supprimer et à remplacer par le chemin où se trouve le projet cloné
 ```
 
 ### 4. Compiler et lancer
