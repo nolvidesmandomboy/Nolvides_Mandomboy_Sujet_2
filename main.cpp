@@ -148,7 +148,11 @@ int main()
     shader.setUniformMat4f("MVP",mvp);
     shader.setUniformMat4f("M", m);
 
-    PointLight pl(glm::vec3(0,300,15), glm::vec3(1,1,1), 100000);
+    //créaton du soleil
+    const float hauteurSoleil = 1000.0f;
+    const float rayonOrbite   = 1000.0f;
+    const float vitesseSoleil = 0.3f;
+    PointLight pl(glm::vec3(rayonOrbite,hauteurSoleil,0.0f), glm::vec3(1,1,1), 2000000.0f);
     pl.Bind(&shader);
 
 
@@ -193,10 +197,12 @@ int main()
         deltaTime = currentTime-lastTime;
         lastTime = currentTime;
 
-
+        float angleSoleil = (float)currentTime * vitesseSoleil;
+        pl.position = glm::vec3(rayonOrbite * glm::cos(angleSoleil),
+        hauteurSoleil, rayonOrbite * glm::sin(angleSoleil));
         ////////////////On bouge la camera///////////////
 
-        o.rotationAngles.y=currentTime;
+        //o.rotationAngles.y=currentTime;
         camera.computeMatrices(width, height);
         p = camera.getProjectionMatrix();
         v = camera.getViewMatrix();
