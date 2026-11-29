@@ -7,6 +7,7 @@
 #include <glm/gtx/transform.hpp>
 
 #include "camera.h"
+#include "pilotcontrols.h"
 #include "shader.h"
 #include "fpscontrols.h"
 #include "navigationcontrols.h"
@@ -113,6 +114,9 @@ int main()
     //Réduction de l'avion
     o.scale = 0.10f;
 
+    // position de l'avion
+    o.position = glm::vec3(0.0f, 5.0f, 0.0f);
+
     //plan carré pour la terre
     const float tailleTerre = 200.0f;
     const float h = tailleTerre / 2.0f;
@@ -159,9 +163,9 @@ int main()
 
 /////////////////////////On crée les contrôles/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-    NavigationControls controls(window, &camera,&pl, &o);
+        PilotControls controls(window, &camera, &o);
 
-        controls.setSpeed(30.0f);
+        // controls.setSpeed(30.0f);
 
 /////////////////////////Boucle de rendu/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
@@ -183,6 +187,9 @@ int main()
     float currentTime, deltaTime;
     camera.Bind(&shader);
 
+    glm::vec3 lumiereAmbiante(0.2f, 0.2f, 0.2f);
+    shader.setUniform3fv("ambiantLight", lumiereAmbiante);
+
     while(glfwGetKey(window, GLFW_KEY_ESCAPE) != GLFW_PRESS && !glfwWindowShouldClose(window)){
 
 
@@ -200,6 +207,9 @@ int main()
         float angleSoleil = (float)currentTime * vitesseSoleil;
         pl.position = glm::vec3(rayonOrbite * glm::cos(angleSoleil),
         hauteurSoleil, rayonOrbite * glm::sin(angleSoleil));
+
+        pl.Bind(&shader);
+
         ////////////////On bouge la camera///////////////
 
         //o.rotationAngles.y=currentTime;
