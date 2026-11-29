@@ -75,4 +75,5 @@ cmake --build build
 
 - Code de base du TP : `OpenGL_API_V9` de Florian Geniet [lien du projet Gitlab](https://gitlab.com/fgeniet/opengl_tp/-/tree/main/corrig%C3%A9/OpenGL_API_V9?ref_type=heads).
 - Bibliothèques : [GLFW](https://www.glfw.org/), [GLEW](https://glew.sourceforge.net/), [GLM](https://github.com/g-truc/glm), [stb_image](https://github.com/nothings/stb), [Dear ImGui](https://github.com/ocornut/imgui).
+- Source du Fichier Obj de l'avion : [Turbosquid](https://www.turbosquid.com/fr/3d-models/boeing-737-airplane-3d-model-2231443)
 - Auteur : Nolvides Mandomboy (GitHub : [nolvidesmandomboy](https://github.com/nolvidesmandomboy)) assisté de l'IA Claude.
