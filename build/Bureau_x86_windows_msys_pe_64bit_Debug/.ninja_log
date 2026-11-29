@@ -49,3 +49,6 @@
 6434	10149	8176651961978098	CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_widgets.cpp.obj	3f6e8818158076aa
 5280	10580	8176651950436778	CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui.cpp.obj	c7158c2b30ede89
 10581	11389	8176652003445286	Simulateur_d_Avion.exe	727b4d81f081e71d
+52	2065	8176672473560911	CMakeFiles/Simulateur_d_Avion.dir/camera.cpp.obj	a63818f7783bc839
+34	2118	8176672473385256	CMakeFiles/Simulateur_d_Avion.dir/main.cpp.obj	fe372387db29288d
+2119	3114	8176672494221601	Simulateur_d_Avion.exe	727b4d81f081e71d
