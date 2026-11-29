@@ -160,7 +160,7 @@ CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 CMAKE_PROJECT_INCLUDE_BEFORE:FILEPATH=C:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug/.qtcreator/cmake-helper/qtcreator-project.cmake
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=OpenGL_v10
+CMAKE_PROJECT_NAME:STATIC=Simulateur_d_Avion
 
 //Value Computed by CMake
 CMAKE_PROJECT_SPDX_LICENSE:STATIC=
@@ -268,6 +268,15 @@ QT_CREATOR_SOURCE_GROUPS:BOOL=ON
 
 //No help, variable specified on the command line.
 QT_QMAKE_EXECUTABLE:FILEPATH=
+
+//Value Computed by CMake
+Simulateur_d_Avion_BINARY_DIR:STATIC=C:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug
+
+//Value Computed by CMake
+Simulateur_d_Avion_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+Simulateur_d_Avion_SOURCE_DIR:STATIC=C:/Users/dell/Simulateur_d_Avion
 
 
 ########################

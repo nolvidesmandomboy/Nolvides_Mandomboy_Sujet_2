@@ -11,7 +11,7 @@
 # =============================================================================
 
 # =============================================================================
-# Project: OpenGL_v10
+# Project: Simulateur_d_Avion
 # Configurations: Debug
 # =============================================================================
 
@@ -51,6 +51,7 @@ build cmake_object_order_depends_target_Simulateur_d_Avion: phony || .
 
 build CMakeFiles/Simulateur_d_Avion.dir/main.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/main.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\main.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -59,6 +60,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/main.cpp.obj: CXX_COMPILER__Simulateur_d
 
 build CMakeFiles/Simulateur_d_Avion.dir/stb_image/stb_image.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/stb_image/stb_image.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\stb_image\stb_image.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -67,6 +69,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/stb_image/stb_image.cpp.obj: CXX_COMPILE
 
 build CMakeFiles/Simulateur_d_Avion.dir/camera.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/camera.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\camera.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -75,6 +78,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/camera.cpp.obj: CXX_COMPILER__Simulateur
 
 build CMakeFiles/Simulateur_d_Avion.dir/controls.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/controls.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\controls.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -83,6 +87,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/controls.cpp.obj: CXX_COMPILER__Simulate
 
 build CMakeFiles/Simulateur_d_Avion.dir/fpscontrols.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/fpscontrols.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\fpscontrols.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -91,6 +96,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/fpscontrols.cpp.obj: CXX_COMPILER__Simul
 
 build CMakeFiles/Simulateur_d_Avion.dir/indexbuffer.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/indexbuffer.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\indexbuffer.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -99,6 +105,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/indexbuffer.cpp.obj: CXX_COMPILER__Simul
 
 build CMakeFiles/Simulateur_d_Avion.dir/navigationcontrols.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/navigationcontrols.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\navigationcontrols.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -107,6 +114,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/navigationcontrols.cpp.obj: CXX_COMPILER
 
 build CMakeFiles/Simulateur_d_Avion.dir/object.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/object.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\object.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -115,6 +123,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/object.cpp.obj: CXX_COMPILER__Simulateur
 
 build CMakeFiles/Simulateur_d_Avion.dir/pointlight.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/pointlight.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\pointlight.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -123,6 +132,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/pointlight.cpp.obj: CXX_COMPILER__Simula
 
 build CMakeFiles/Simulateur_d_Avion.dir/renderer.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/renderer.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\renderer.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -131,6 +141,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/renderer.cpp.obj: CXX_COMPILER__Simulate
 
 build CMakeFiles/Simulateur_d_Avion.dir/shader.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/shader.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\shader.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -139,6 +150,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/shader.cpp.obj: CXX_COMPILER__Simulateur
 
 build CMakeFiles/Simulateur_d_Avion.dir/texture.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/texture.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\texture.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -147,6 +159,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/texture.cpp.obj: CXX_COMPILER__Simulateu
 
 build CMakeFiles/Simulateur_d_Avion.dir/userinterface.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/userinterface.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\userinterface.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -155,6 +168,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/userinterface.cpp.obj: CXX_COMPILER__Sim
 
 build CMakeFiles/Simulateur_d_Avion.dir/uvbuffer.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/uvbuffer.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\uvbuffer.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -163,6 +177,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/uvbuffer.cpp.obj: CXX_COMPILER__Simulate
 
 build CMakeFiles/Simulateur_d_Avion.dir/vertexarray.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/vertexarray.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\vertexarray.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -171,6 +186,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/vertexarray.cpp.obj: CXX_COMPILER__Simul
 
 build CMakeFiles/Simulateur_d_Avion.dir/vertexbuffer.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/vertexbuffer.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\vertexbuffer.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -179,6 +195,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/vertexbuffer.cpp.obj: CXX_COMPILER__Simu
 
 build CMakeFiles/Simulateur_d_Avion.dir/vertexbufferlayout.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/vertexbufferlayout.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\vertexbufferlayout.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -187,6 +204,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/vertexbufferlayout.cpp.obj: CXX_COMPILER
 
 build CMakeFiles/Simulateur_d_Avion.dir/imgui/backends/imgui_impl_glfw.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/imgui/backends/imgui_impl_glfw.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\imgui\backends\imgui_impl_glfw.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -195,6 +213,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/imgui/backends/imgui_impl_glfw.cpp.obj: 
 
 build CMakeFiles/Simulateur_d_Avion.dir/imgui/backends/imgui_impl_opengl3.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/imgui/backends/imgui_impl_opengl3.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\imgui\backends\imgui_impl_opengl3.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -203,6 +222,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/imgui/backends/imgui_impl_opengl3.cpp.ob
 
 build CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/imgui/imgui.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\imgui\imgui.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -211,6 +231,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui.cpp.obj: CXX_COMPILER__Simul
 
 build CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_demo.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/imgui/imgui_demo.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\imgui\imgui_demo.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -219,6 +240,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_demo.cpp.obj: CXX_COMPILER__
 
 build CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_draw.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/imgui/imgui_draw.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\imgui\imgui_draw.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -227,6 +249,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_draw.cpp.obj: CXX_COMPILER__
 
 build CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_tables.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/imgui/imgui_tables.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\imgui\imgui_tables.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -235,6 +258,7 @@ build CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_tables.cpp.obj: CXX_COMPILER
 
 build CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_widgets.cpp.obj: CXX_COMPILER__Simulateur_d_Avion_unscanned_Debug C$:/Users/dell/Simulateur_d_Avion/imgui/imgui_widgets.cpp || cmake_object_order_depends_target_Simulateur_d_Avion
   CONFIG = Debug
+  DEFINES = -DGLFW_DLL -DGLM_ENABLE_EXPERIMENTAL
   DEP_FILE = CMakeFiles\Simulateur_d_Avion.dir\imgui\imgui_widgets.cpp.obj.d
   FLAGS = -g -std=gnu++11 -fdiagnostics-color=always
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
@@ -249,10 +273,10 @@ build CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_widgets.cpp.obj: CXX_COMPILE
 #############################################
 # Link the executable Simulateur_d_Avion.exe
 
-build Simulateur_d_Avion.exe: CXX_EXECUTABLE_LINKER__Simulateur_d_Avion_Debug CMakeFiles/Simulateur_d_Avion.dir/main.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/stb_image/stb_image.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/camera.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/controls.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/fpscontrols.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/indexbuffer.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/navigationcontrols.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/object.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/pointlight.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/renderer.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/shader.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/texture.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/userinterface.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/uvbuffer.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/vertexarray.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/vertexbuffer.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/vertexbufferlayout.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/backends/imgui_impl_glfw.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/backends/imgui_impl_opengl3.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_demo.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_draw.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_tables.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_widgets.cpp.obj
+build Simulateur_d_Avion.exe: CXX_EXECUTABLE_LINKER__Simulateur_d_Avion_Debug CMakeFiles/Simulateur_d_Avion.dir/main.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/stb_image/stb_image.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/camera.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/controls.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/fpscontrols.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/indexbuffer.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/navigationcontrols.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/object.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/pointlight.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/renderer.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/shader.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/texture.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/userinterface.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/uvbuffer.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/vertexarray.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/vertexbuffer.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/vertexbufferlayout.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/backends/imgui_impl_glfw.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/backends/imgui_impl_opengl3.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_demo.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_draw.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_tables.cpp.obj CMakeFiles/Simulateur_d_Avion.dir/imgui/imgui_widgets.cpp.obj | C$:/msys64/ucrt64/lib/libglew32.dll.a C$:/msys64/ucrt64/lib/libglfw3.dll.a
   CONFIG = Debug
   FLAGS = -g
-  LINK_LIBRARIES = -lglfw  -lGLEW  -llibGLEW.so  -llibGLU.so  -llibGL.so  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  LINK_LIBRARIES = -lopengl32  -lglu32  C:/msys64/ucrt64/lib/libglew32.dll.a  C:/msys64/ucrt64/lib/libglfw3.dll.a  -lopengl32  -lopengl32  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\Simulateur_d_Avion.dir
   POST_BUILD = cd .
   PRE_LINK = cd .
@@ -306,14 +330,14 @@ build all: phony Simulateur_d_Avion.exe
 #############################################
 # Re-run CMake if any of its inputs changed.
 
-build build.ninja C$:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug/cmake_install.cmake: RERUN_CMAKE | .qtcreator/cmake-helper/package-manager.cmake .qtcreator/cmake-helper/qtcreator-project.cmake C$:/Users/dell/Simulateur_d_Avion/CMakeLists.txt C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.4.3/CMakeCXXCompiler.cmake CMakeFiles/4.4.3/CMakeRCCompiler.cmake CMakeFiles/4.4.3/CMakeSystem.cmake
+build build.ninja C$:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug/cmake_install.cmake: RERUN_CMAKE | .qtcreator/cmake-helper/package-manager.cmake .qtcreator/cmake-helper/qtcreator-project.cmake C$:/Users/dell/Simulateur_d_Avion/CMakeLists.txt C$:/msys64/ucrt64/lib/cmake/glew/CopyImportedTargetProperties.cmake C$:/msys64/ucrt64/lib/cmake/glew/glew-config.cmake C$:/msys64/ucrt64/lib/cmake/glew/glew-targets-noconfig.cmake C$:/msys64/ucrt64/lib/cmake/glew/glew-targets.cmake C$:/msys64/ucrt64/lib/cmake/glfw3/glfw3Config.cmake C$:/msys64/ucrt64/lib/cmake/glfw3/glfw3ConfigVersion.cmake C$:/msys64/ucrt64/lib/cmake/glfw3/glfw3Targets-release.cmake C$:/msys64/ucrt64/lib/cmake/glfw3/glfw3Targets.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeFindDependencyMacro.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/CheckCXXSourceCompiles.cmake C$:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFileCXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/CheckLibraryExists.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindGLEW.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindOpenGL.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageHandleStandardArgs.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageMessage.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindThreads.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CheckCommon.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/WindowsPaths.cmake C$:/msys64/ucrt64/share/cmake/Modules/SelectLibraryConfigurations.cmake CMakeCache.txt CMakeFiles/4.4.3/CMakeCXXCompiler.cmake CMakeFiles/4.4.3/CMakeRCCompiler.cmake CMakeFiles/4.4.3/CMakeSystem.cmake
   pool = console
 
 
 #############################################
 # A missing CMake input file is not an error.
 
-build .qtcreator/cmake-helper/package-manager.cmake .qtcreator/cmake-helper/qtcreator-project.cmake C$:/Users/dell/Simulateur_d_Avion/CMakeLists.txt C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/WindowsPaths.cmake CMakeCache.txt CMakeFiles/4.4.3/CMakeCXXCompiler.cmake CMakeFiles/4.4.3/CMakeRCCompiler.cmake CMakeFiles/4.4.3/CMakeSystem.cmake: phony
+build .qtcreator/cmake-helper/package-manager.cmake .qtcreator/cmake-helper/qtcreator-project.cmake C$:/Users/dell/Simulateur_d_Avion/CMakeLists.txt C$:/msys64/ucrt64/lib/cmake/glew/CopyImportedTargetProperties.cmake C$:/msys64/ucrt64/lib/cmake/glew/glew-config.cmake C$:/msys64/ucrt64/lib/cmake/glew/glew-targets-noconfig.cmake C$:/msys64/ucrt64/lib/cmake/glew/glew-targets.cmake C$:/msys64/ucrt64/lib/cmake/glfw3/glfw3Config.cmake C$:/msys64/ucrt64/lib/cmake/glfw3/glfw3ConfigVersion.cmake C$:/msys64/ucrt64/lib/cmake/glfw3/glfw3Targets-release.cmake C$:/msys64/ucrt64/lib/cmake/glfw3/glfw3Targets.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCXXInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeCommonLanguageInclude.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeFindDependencyMacro.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeGenericSystem.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeInitializeConfigs.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeLanguageInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeRCInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/CMakeSystemSpecificInitialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/CheckCXXSourceCompiles.cmake C$:/msys64/ucrt64/share/cmake/Modules/CheckIncludeFileCXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/CheckLibraryExists.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/CMakeCommonCompilerMacros.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Compiler/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindGLEW.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindOpenGL.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageHandleStandardArgs.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindPackageMessage.cmake C$:/msys64/ucrt64/share/cmake/Modules/FindThreads.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCXXLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CMakeCommonLinkerInformation.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CheckCommon.cmake C$:/msys64/ucrt64/share/cmake/Modules/Internal/CheckSourceCompiles.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Linker/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX-ABI.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU-CXX.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-GNU.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-Initialize.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows-windres.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/Windows.cmake C$:/msys64/ucrt64/share/cmake/Modules/Platform/WindowsPaths.cmake C$:/msys64/ucrt64/share/cmake/Modules/SelectLibraryConfigurations.cmake CMakeCache.txt CMakeFiles/4.4.3/CMakeCXXCompiler.cmake CMakeFiles/4.4.3/CMakeRCCompiler.cmake CMakeFiles/4.4.3/CMakeSystem.cmake: phony
 
 
 #############################################

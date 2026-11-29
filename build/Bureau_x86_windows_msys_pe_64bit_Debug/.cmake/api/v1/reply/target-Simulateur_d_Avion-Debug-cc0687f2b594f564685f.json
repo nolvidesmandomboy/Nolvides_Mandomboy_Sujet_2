@@ -14,11 +14,18 @@
 		"commands" : 
 		[
 			"add_executable",
-			"target_link_libraries"
+			"target_link_libraries",
+			"set_target_properties",
+			"copy_imported_target_properties",
+			"find_package",
+			"target_compile_definitions"
 		],
 		"files" : 
 		[
-			"CMakeLists.txt"
+			"CMakeLists.txt",
+			"C:/msys64/ucrt64/lib/cmake/glew/CopyImportedTargetProperties.cmake",
+			"C:/msys64/ucrt64/lib/cmake/glew/glew-config.cmake",
+			"C:/msys64/ucrt64/share/cmake/Modules/FindGLEW.cmake"
 		],
 		"nodes" : 
 		[
@@ -34,7 +41,45 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 25,
+				"line" : 31,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 28,
+				"parent" : 0
+			},
+			{
+				"file" : 3,
+				"parent" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 3,
+				"line" : 139,
+				"parent" : 4
+			},
+			{
+				"file" : 2,
+				"parent" : 5
+			},
+			{
+				"command" : 3,
+				"file" : 2,
+				"line" : 56,
+				"parent" : 6
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 67,
+				"parent" : 7
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 14,
 				"parent" : 0
 			}
 		]
@@ -44,6 +89,25 @@
 		"major" : 2,
 		"minor" : 11
 	},
+	"compileDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "OpenGL::GL::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "OpenGL::GLU::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "GLEW::GLEW::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "glfw::@6890427a1f51a3e7e1df"
+		}
+	],
 	"compileGroups" : 
 	[
 		{
@@ -51,6 +115,17 @@
 			[
 				{
 					"fragment" : "-g -std=gnu++11 -fdiagnostics-color=always"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 2,
+					"define" : "GLFW_DLL"
+				},
+				{
+					"backtrace" : 9,
+					"define" : "GLM_ENABLE_EXPERIMENTAL"
 				}
 			],
 			"language" : "CXX",
@@ -102,27 +177,32 @@
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "-lglfw",
+				"fragment" : "-lopengl32",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "-lGLEW",
+				"fragment" : "-lglu32",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "-llibGLEW.so",
+				"fragment" : "C:\\msys64\\ucrt64\\lib\\libglew32.dll.a",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "-llibGLU.so",
+				"fragment" : "C:\\msys64\\ucrt64\\lib\\libglfw3.dll.a",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 2,
-				"fragment" : "-llibGL.so",
+				"fragment" : "-lopengl32",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 8,
+				"fragment" : "-lopengl32",
 				"role" : "libraries"
 			},
 			{
@@ -136,23 +216,19 @@
 	[
 		{
 			"backtrace" : 2,
-			"fragment" : "glfw"
+			"id" : "OpenGL::GL::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 2,
-			"fragment" : "GLEW"
+			"id" : "OpenGL::GLU::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 2,
-			"fragment" : "libGLEW.so"
+			"id" : "GLEW::GLEW::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 2,
-			"fragment" : "libGLU.so"
-		},
-		{
-			"backtrace" : 2,
-			"fragment" : "libGL.so"
+			"id" : "glfw::@6890427a1f51a3e7e1df"
 		}
 	],
 	"name" : "Simulateur_d_Avion",

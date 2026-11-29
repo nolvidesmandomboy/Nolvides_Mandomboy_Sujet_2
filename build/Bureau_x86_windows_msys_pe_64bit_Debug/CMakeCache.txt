@@ -160,7 +160,7 @@ CMAKE_PROJECT_HOMEPAGE_URL:STATIC=
 CMAKE_PROJECT_INCLUDE_BEFORE:FILEPATH=C:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug/.qtcreator/cmake-helper/qtcreator-project.cmake
 
 //Value Computed by CMake
-CMAKE_PROJECT_NAME:STATIC=OpenGL_v10
+CMAKE_PROJECT_NAME:STATIC=Simulateur_d_Avion
 
 //Value Computed by CMake
 CMAKE_PROJECT_SPDX_LICENSE:STATIC=
@@ -248,6 +248,21 @@ CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
 // Studio IDE projects all commands are done without /nologo.
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
+//The directory containing a CMake configuration file for GLEW.
+GLEW_DIR:PATH=C:/msys64/ucrt64/lib/cmake/glew
+
+//Path to a library.
+GLEW_LIBRARY_DEBUG:FILEPATH=GLEW_LIBRARY_DEBUG-NOTFOUND
+
+//Path to a library.
+GLEW_LIBRARY_RELEASE:FILEPATH=GLEW_LIBRARY_RELEASE-NOTFOUND
+
+//OpenGL library for win32
+OPENGL_gl_LIBRARY:STRING=opengl32
+
+//GLU library for win32
+OPENGL_glu_LIBRARY:STRING=glu32
+
 //Value Computed by CMake
 OpenGL_v10_BINARY_DIR:STATIC=C:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug
 
@@ -268,6 +283,18 @@ QT_CREATOR_SOURCE_GROUPS:BOOL=ON
 
 //No help, variable specified on the command line.
 QT_QMAKE_EXECUTABLE:FILEPATH=
+
+//Value Computed by CMake
+Simulateur_d_Avion_BINARY_DIR:STATIC=C:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug
+
+//Value Computed by CMake
+Simulateur_d_Avion_IS_TOP_LEVEL:STATIC=ON
+
+//Value Computed by CMake
+Simulateur_d_Avion_SOURCE_DIR:STATIC=C:/Users/dell/Simulateur_d_Avion
+
+//The directory containing a CMake configuration file for glfw3.
+glfw3_DIR:PATH=C:/msys64/ucrt64/lib/cmake/glfw3
 
 
 ########################
@@ -339,6 +366,8 @@ CMAKE_GENERATOR_INSTANCE:INTERNAL=
 CMAKE_GENERATOR_PLATFORM:INTERNAL=
 //Name of generator toolset.
 CMAKE_GENERATOR_TOOLSET:INTERNAL=
+//Test CMAKE_HAVE_LIBC_PTHREAD
+CMAKE_HAVE_LIBC_PTHREAD:INTERNAL=1
 //Source directory with the top level CMakeLists.txt file for this
 // project
 CMAKE_HOME_DIRECTORY:INTERNAL=C:/Users/dell/Simulateur_d_Avion
@@ -417,5 +446,19 @@ CMAKE_TAPI-ADVANCED:INTERNAL=1
 CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
 //Deprecated.  Use -W[no-]deprecated instead.
 CMAKE_WARN_DEPRECATED:INTERNAL=ON
+//Details about finding GLEW
+FIND_PACKAGE_MESSAGE_DETAILS_GLEW:INTERNAL=[C:/msys64/ucrt64/lib/cmake/glew/glew-config.cmake][v()]
+//Details about finding OpenGL
+FIND_PACKAGE_MESSAGE_DETAILS_OpenGL:INTERNAL=[opengl32][ ][v()]
+//Details about finding Threads
+FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
+//ADVANCED property for variable: GLEW_LIBRARY_DEBUG
+GLEW_LIBRARY_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: GLEW_LIBRARY_RELEASE
+GLEW_LIBRARY_RELEASE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_gl_LIBRARY
+OPENGL_gl_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_glu_LIBRARY
+OPENGL_glu_LIBRARY-ADVANCED:INTERNAL=1
 QTCREATOR_CMAKE_HELPER_DIRECTORY:INTERNAL=C:/Users/dell/Simulateur_d_Avion/build/Bureau_x86_windows_msys_pe_64bit_Debug/.qtcreator/cmake-helper
 

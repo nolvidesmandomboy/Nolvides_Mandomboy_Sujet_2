@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.5)
 
-project(OpenGL_v10 LANGUAGES CXX)
+project(Simulateur_d_Avion LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 11)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -10,6 +10,8 @@ controls.cpp controls.h fpscontrols.cpp fpscontrols.h indexbuffer.cpp indexbuffe
 object.cpp object.h pointlight.cpp pointlight.h renderer.cpp renderer.h shader.cpp shader.h texture.cpp texture.h userinterface.cpp
 userinterface.h uvbuffer.cpp uvbuffer.h vertexarray.cpp vertexarray.h vertexbuffer.cpp vertexbuffer.h vertexbufferlayout.cpp vertexbufferlayout.h
 imgui/backends/imgui_impl_glfw.cpp imgui/backends/imgui_impl_glfw.h imgui/backends/imgui_impl_opengl3.cpp imgui/backends/imgui_impl_opengl3.h imgui/imconfig.h imgui/imgui.cpp imgui/imgui.h imgui/imgui_demo.cpp imgui/imgui_draw.cpp imgui/imgui_internal.h imgui/imgui_tables.cpp imgui/imgui_widgets.cpp imgui/imstb_rectpack.h imgui/imstb_textedit.h imgui/imstb_truetype.h)
+
+target_compile_definitions(Simulateur_d_Avion PRIVATE GLM_ENABLE_EXPERIMENTAL)
 
 #find_package( OpenGL REQUIRED )
 
@@ -22,4 +24,13 @@ imgui/backends/imgui_impl_glfw.cpp imgui/backends/imgui_impl_glfw.h imgui/backen
 #)
 
 
-target_link_libraries(Simulateur_d_Avion glfw GLEW libGLEW.so libGLU.so libGL.so )
+find_package(OpenGL REQUIRED)
+find_package(GLEW REQUIRED)
+find_package(glfw3 REQUIRED)
+
+target_link_libraries(Simulateur_d_Avion PRIVATE
+    OpenGL::GL
+    OpenGL::GLU
+    GLEW::GLEW
+    glfw
+)

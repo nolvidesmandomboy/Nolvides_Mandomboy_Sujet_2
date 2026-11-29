@@ -28,7 +28,7 @@
 					[
 						0
 					],
-					"name" : "OpenGL_v10",
+					"name" : "Simulateur_d_Avion",
 					"targetIndexes" : 
 					[
 						0
@@ -40,7 +40,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "Simulateur_d_Avion::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-Simulateur_d_Avion-Debug-a02e9ee9e6b86758a2a6.json",
+					"jsonFile" : "target-Simulateur_d_Avion-Debug-6a214e0d4c47b1781544.json",
 					"name" : "Simulateur_d_Avion",
 					"projectIndex" : 0
 				}

@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "OpenGL_v10.exe"
+			"path" : "Simulateur_d_Avion.exe"
 		},
 		{
-			"path" : "OpenGL_v10.pdb"
+			"path" : "Simulateur_d_Avion.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -14,7 +14,8 @@
 		"commands" : 
 		[
 			"add_executable",
-			"target_link_libraries"
+			"target_link_libraries",
+			"target_compile_definitions"
 		],
 		"files" : 
 		[
@@ -34,7 +35,13 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 25,
+				"line" : 27,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 14,
 				"parent" : 0
 			}
 		]
@@ -51,6 +58,13 @@
 			[
 				{
 					"fragment" : "-g -std=gnu++11 -fdiagnostics-color=always"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 3,
+					"define" : "GLM_ENABLE_EXPERIMENTAL"
 				}
 			],
 			"language" : "CXX",
@@ -91,7 +105,7 @@
 			]
 		}
 	],
-	"id" : "OpenGL_v10::@6890427a1f51a3e7e1df",
+	"id" : "Simulateur_d_Avion::@6890427a1f51a3e7e1df",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -155,8 +169,8 @@
 			"fragment" : "libGL.so"
 		}
 	],
-	"name" : "OpenGL_v10",
-	"nameOnDisk" : "OpenGL_v10.exe",
+	"name" : "Simulateur_d_Avion",
+	"nameOnDisk" : "Simulateur_d_Avion.exe",
 	"paths" : 
 	{
 		"build" : ".",
