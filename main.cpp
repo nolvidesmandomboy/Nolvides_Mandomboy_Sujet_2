@@ -83,8 +83,8 @@ int main()
     Camera camera(width, height);
 
     // Ajout des contrôles à la caméra
-    camera.position = glm::vec3(0.0f, 25.0f, 80.0f);
-    camera.verticalAngle = -0.25f;
+    camera.position = glm::vec3(0.0f, 10.0f, 30.0f);
+    camera.verticalAngle = -0.2f;
 
 /////////////////////////Instenciation des shaders///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
@@ -102,13 +102,16 @@ int main()
 
 
     //Object o(path+"/obj/suzanne.obj",path+"/textures/texture_suzanne.png");
-    Object o(path+"/obj/Avion_Geodata.obj", path+"/textures/marbre.png");
+    Object o(path+"/obj/Avion_Geodata.obj", path+"/textures/GEODATA-1-scaled.jpg");
     //Object o(path+"/obj/dora1.obj",path+"/textures/dora1.png");
     //Object o2("/home/FGeniet/ENSG/2022-2023/OpenGL/opengl_api_tsi/obj/dora2.obj","/home/FGeniet/ENSG/2022-2023/OpenGL/opengl_api_tsi/textures/dora2.png");
     //Object o("/home/FGeniet/ENSG/2022-2023/OpenGL/opengl_api_tsi/obj/cube2.obj","/home/FGeniet/ENSG/2022-2023/OpenGL/opengl_api_tsi/textures/marbre.png");
 
     //Changement de position du singe
-    o.position.y = 2.0f;
+    //o.position.y = 2.0f;
+
+    //Réduction de l'avion
+    o.scale = 0.25f;
 
     //plan carré pour la terre
     const float tailleTerre = 200.0f;

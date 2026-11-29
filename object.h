@@ -22,6 +22,7 @@ public:
     void Draw() const;
     glm::vec3 position;
     glm::vec3 rotationAngles;
+    float scale = 1.0f;
     glm::mat4 getModelMatrix();
 
 private:
