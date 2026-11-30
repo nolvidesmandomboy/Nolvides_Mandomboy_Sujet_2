@@ -41,7 +41,7 @@ Le projet a été développé sous Windows avec **MSYS2 (UCRT64)**, CMake et Qt 
 ### 1. Récupérer le projet
 
 ```bash
-git clone https://github.com/nolvidesmandomboy/Nolvides_Mandomboy_Sujet_2
+git clone https://github.com/nolvidesmandomboy/Nolvides_Mandomboy_Sujet_2.git
 ```
 
 ### 2. Adapter le chemin du projet 
